@@ -1,0 +1,37 @@
+{
+  "name": "assemblyai-podcast-transcribe",
+  "version": "0.1.0",
+  "description": "Unofficial community plugin: transcribe podcast and interview audio with your AssemblyAI account. Multi-speaker transcripts (speaker labels on by default), SRT/VTT subtitles, transcript lookup. Not affiliated with AssemblyAI.",
+  "author": {
+    "name": "William Rose"
+  },
+  "homepage": "https://github.com/wrose99/assemblyai-podcast-transcribe",
+  "repository": "https://github.com/wrose99/assemblyai-podcast-transcribe",
+  "license": "MIT",
+  "keywords": [
+    "assemblyai",
+    "transcription",
+    "speech-to-text",
+    "podcast",
+    "speaker-diarization",
+    "subtitles",
+    "mcp"
+  ],
+  "displayName": "AssemblyAI Podcast Transcribe (unofficial)",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "ASSEMBLYAI_API_KEY": {
+        "type": "string",
+        "title": "AssemblyAI API key",
+        "description": "Your AssemblyAI API key (assemblyai.com/dashboard). Stored as a plugin secret, never in the plugin files.",
+        "format": "password"
+      }
+    },
+    "required": [
+      "ASSEMBLYAI_API_KEY"
+    ]
+  }
+}

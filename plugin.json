@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "assemblyai-podcast-transcribe",
+  "version": "0.1.0",
+  "description": "Unofficial community plugin: transcribe podcast and interview audio with your AssemblyAI account. Multi-speaker transcripts (speaker labels on by default), SRT/VTT subtitles, transcript lookup. Not affiliated with AssemblyAI.",
+  "author": {
+    "name": "William Rose",
+    "url": "https://github.com/wrose99"
+  },
+  "homepage": "https://github.com/wrose99/assemblyai-podcast-transcribe",
+  "repository": "https://github.com/wrose99/assemblyai-podcast-transcribe",
+  "license": "MIT",
+  "keywords": [
+    "assemblyai",
+    "transcription",
+    "speech-to-text",
+    "podcast",
+    "speaker-diarization",
+    "subtitles",
+    "mcp"
+  ]
+}
